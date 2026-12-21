@@ -2,6 +2,10 @@
 
 A responsive weather dashboard with a voice-enabled, conversational weather assistant. Built using vanilla JavaScript ES modules and a Node.js backend that keeps the OpenWeatherMap API credential out of browser code.
 
+## Live Demo
+
+[Visit WeatherNow](https://weather-now-one-swart.vercel.app/)
+
 ## Features
 
 - Current weather, temperature, feels-like temperature, humidity, wind and atmospheric pressure.
@@ -22,7 +26,7 @@ A responsive weather dashboard with a voice-enabled, conversational weather assi
 | Weather data | OpenWeatherMap current weather and 5-day forecast APIs |
 | Voice | Web Speech API |
 | Testing | Node.js built-in test runner |
-| Deployment | Vercel-ready serverless function (deployment pending) |
+| Deployment | Vercel-ready serverless function (deployment done) |
 
 ## Architecture
 
