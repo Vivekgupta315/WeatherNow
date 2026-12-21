@@ -1,0 +1,11 @@
+{
+  "name": "weathernow",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "dev": "node --env-file=.env.local server.js",
+    "test": "node --test"
+  }
+}

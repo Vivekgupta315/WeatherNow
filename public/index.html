@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Weather App</title>
+    <link rel="stylesheet" href="weather.css">
+</head>
+<body>
+    <main class="app">
+        <header class="app-header">
+            <div>
+                <p class="eyebrow">WEATHER DASHBOARD</p>
+                <h1>Weather<span>Now</span></h1>
+                <p class="subtitle">Your daily weather, at a glance.</p>
+            </div>
+        </header>
+
+        <form class="search-bar" id="searchForm">
+            <input
+                type="text"
+                id="city"
+                placeholder="Enter a city, e.g. Delhi"
+                aria-label="City name"
+                autocomplete="off"
+            >
+            <button type="submit" id="search">Search</button>
+        </form>
+
+        <p class="status" id="status" role="status"></p>
+
+        <div class="dashboard">
+            <!-- LEFT: current weather -->
+            <section class="current-panel glass-panel" id="weatherInfo" hidden>
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">CURRENT WEATHER</p>
+                        <h2 id="cityName">City</h2>
+                        <p class="condition" id="condition">Weather condition</p>
+                    </div>
+                    <button class="unit-button" id="unitToggle" type="button">Switch to °F</button>
+                </div>
+
+                <div class="temperature-row">
+                    <img id="weatherIcon" src="" alt="Weather icon">
+                    <p class="temperature" id="temp">--°C</p>
+                </div>
+                <p class="feels-like" id="feelsLike">Feels like: --°C</p>
+
+                <div class="weather-details">
+                    <div class="detail-card">
+                        <span class="detail-label">Humidity</span>
+                        <strong id="humidity">--%</strong>
+                    </div>
+                    <div class="detail-card">
+                        <span class="detail-label">Wind</span>
+                        <strong id="wind">-- m/s</strong>
+                    </div>
+                    <div class="detail-card">
+                        <span class="detail-label">Pressure</span>
+                        <strong id="pressure">-- hPa</strong>
+                    </div>
+                </div>
+            </section>
+
+            <!-- RIGHT: five daily forecast cards -->
+            <section class="forecast-panel glass-panel" id="forecastSection" hidden>
+                <div class="panel-heading forecast-heading">
+                    <div>
+                        <p class="eyebrow">UPCOMING DAYS</p>
+                        <h2>5-Day Forecast</h2>
+                    </div>
+                </div>
+                <div id="forecastContainer" class="forecastContainer"></div>
+            </section>
+        </div>
+       
+<!-- AI WEATHER ASSISTANT -->
+<section class="ai-assistant glass-panel" id="aiAssistant">
+
+    <div class="ai-header">
+        <div>
+            <p class="eyebrow">YOUR PERSONAL WEATHER GUIDE</p>
+            <h2>🤖 AI Weather Assistant</h2>
+            <p>Ask me anything about your weather.</p>
+        </div>
+
+        <span class="ai-status">● Online</span>
+    </div>
+
+    <div class="chat-box" id="chatBox" role="log" aria-live="polite">
+        <div class="bot-message">
+            Hello! 👋 I'm your Weather Assistant.
+            How can I help you with the weather today?
+        </div>
+    </div>
+
+    
+<div class="chat-input-area">
+
+    <input
+        type="text"
+        id="userQuestion"
+        placeholder="Type a weather question or speak..."
+        aria-label="Weather question" autocomplete="off"
+    >
+
+    <!-- Voice input button -->
+    <button id="voiceButton" type="button" title="Start or stop listening" aria-label="Start or stop voice input" aria-pressed="false">
+        🎙️
+    </button>
+
+    <!-- Text submit button -->
+    <button id="askAI" type="button">
+        Ask
+    </button>
+
+</div>
+
+<p id="voiceStatus" class="voice-status" role="status">
+    Tap the microphone or Ask with an empty message to speak.
+</p>
+
+
+    <div class="suggestion-buttons">
+        <button class="suggestion" type="button">
+            Should I carry an umbrella?
+        </button>
+
+        <button class="suggestion" type="button">
+            What should I wear?
+        </button>
+
+        <button class="suggestion" type="button">
+            Is it good for travelling?
+        </button>
+    </div>
+
+</section>
+
+        <footer class="footer">Weather data provided by OpenWeather</footer>
+    </main>
+
+    <script type="module" src="./js/main.js"></script>
+</body>
+</html>
+
